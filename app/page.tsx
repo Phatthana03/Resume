@@ -130,7 +130,7 @@ export default function Home() {
         <div className="mx-auto max-w-6xl">
           <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
             <div>
-              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#d35b4d]">
+              <p className="text-lg font-semibold uppercase tracking-[0.18em] text-[#d35b4d]">
                 Work Experience
               </p>
               <h2 className="mt-3 text-3xl font-semibold text-[#171412] sm:text-4xl">
@@ -177,7 +177,7 @@ export default function Home() {
       <section id="skills" className="px-6 py-20 sm:px-10 lg:px-16">
         <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[0.8fr_1.2fr]">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#4b705c]">
+            <p className="text-lg font-semibold uppercase tracking-[0.18em] text-[#4b705c]">
               Skills
             </p>
             <h2 className="mt-3 text-3xl font-semibold text-[#171412] sm:text-4xl">
@@ -205,7 +205,7 @@ export default function Home() {
       <section id="contact" className="bg-[#171412] px-6 py-20 text-white sm:px-10 lg:px-16">
         <div className="mx-auto flex max-w-6xl flex-col justify-between gap-8 sm:flex-row sm:items-end">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#eeb960]">
+            <p className="text-lg font-semibold uppercase tracking-[0.18em] text-[#eeb960]">
               Contact
             </p>
             <h2 className="mt-3 max-w-2xl text-3xl font-semibold sm:text-5xl">
